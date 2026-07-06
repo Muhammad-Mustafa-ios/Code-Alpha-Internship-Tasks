@@ -18,7 +18,7 @@ def Sigle_player(single_words,computer,player):
     os.system("cls")
     print("============ Haggman's Game ===========\n")
     print("============ Sigle Player ===========\n")
-    slow_print("Computer is Searching a word ####################\n")
+    slow_print("Computer is Searching a word [ ############################## ]\n")
 
     random_word=random.choice(single_words).upper()
     
@@ -60,9 +60,8 @@ def Sigle_player(single_words,computer,player):
            
             print(f"(Chances Left:{chance})\n")
             print("Word:",end=" ")
-            for x in range(len(random_word)):
-             guess_space.append('-')
-             print(guess_space[x],end=" ")
+            for letter in guess_space:
+             print(letter, end=" ")
             print(end="           ")
     else:
         slow_print("\nBest of Luck For The Next Time ..............!\n")
@@ -75,13 +74,13 @@ def Sigle_player(single_words,computer,player):
 def Multi_player(player_1,player_2):
    
     print("============ Multi Player ===========\n")
-    slow_print("Loading Please Wait ####################\n\n")
-    slow_print("Loading Player 01 #########################\n")
+   
+    slow_print("Loading Player 01 ######################################\n")
     word=input("Enter your Word Player 01: ").upper()
     
     chance=len(word)+3
     guess_space=[]
-    slow_print("\n\nLoading Player 02 #########################\n")
+    slow_print("\n\nLoading Player 02 ######################################\n")
     print("Word:",end=" ")
     for x in range(len(word)):
         guess_space.append('-')
@@ -117,10 +116,8 @@ def Multi_player(player_1,player_2):
             print("Wrong Guess Player 02....Try Again",end="      ")
             print(f"(Chances Left:{chance})\n")
             print("Word:",end=" ")
-            for x in range(len(word)):
-             guess_space.append('-')
-             print(guess_space[x],end=" ")
-            print(end="           ")
+            for letter in guess_space:
+             print(letter, end=" ")
     else:
         slow_print("\nGreat Word ""Player 01"",You Win The Match ..............!\n")
         player_1=player_1+10
@@ -129,7 +126,7 @@ def Multi_player(player_1,player_2):
         
                 
 def score_board(player_1,player_2):
-    print("\n============ Score Board ==============\n")
+    slow_print("\n============ Score Board ==============\n")
     print(f"Player 1 score---->{player_1}points")
     print(f"Player 2 score---->{player_2}points\n")
     if player_1>player_2:
@@ -170,7 +167,7 @@ single_words=["Pakistan","Iqbal"]
 while True:
  
  print("============ Haggman's Game ===========\n")
- slow_print("Loading Please Wait ####################\n\n")
+ slow_print("Loading Please Wait ################################\n")
  print("1:New Game")
  print("2:Sigle Player")
  print("3:Multiplayer Player")
@@ -182,7 +179,7 @@ while True:
 
     case '1':
         player_1,player_2=New_game(player_1,player_2)
-        slow_print("New Game Loading #################################\n")
+        slow_print("New Game Loading ###############################\n")
         continue
        
     case '2':
